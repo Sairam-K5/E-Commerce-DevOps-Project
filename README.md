@@ -11,7 +11,7 @@ This version has been modified and used for learning and experimentation purpose
 ---
 
 
-# Ultimate DevOps Project – Microservices + Observability + CI/CD
+# E-Commerce DevOps Project – Microservices + Observability + CI/CD
 
 A complete, production-style DevOps showcase built using the OpenTelemetry Astronomy Shop microservices application, 
 extended with containerization, Kubernetes, CI/CD automation, GitOps readiness, and Infrastructure as Code (Terraform).
